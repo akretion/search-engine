@@ -11,7 +11,7 @@ from vcr_unittest import VCRMixin
 
 from odoo import tools
 from odoo.modules.module import get_resource_path
-from odoo.tests.common import TransactionCase
+from odoo.tests.common import SavepointCase
 
 
 def load_xml(env, module, filepath):
@@ -26,7 +26,7 @@ def load_xml(env, module, filepath):
     )
 
 
-class TestSeBackendCaseBase(TransactionCase):
+class TestSeBackendCaseBase(SavepointCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
